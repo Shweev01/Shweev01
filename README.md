@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Shweta%20Singh&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Scientist%20|%20Machine%20Learning%20%26%20AI%20Engineer&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Shweta%20Singh&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Scientist%20|%20Machine%20Learning%20and%20AI%20Engineer&descAlignY=55&descSize=18" width="100%"/>
 
 <a href="https://shweta-ai-portfolio.vercel.app">
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&duration=3000&pause=1200&color=A78BFA&center=true&vCenter=true&width=650&height=45&lines=Building+intelligent+systems+that+learn;Turning+raw+data+into+real+decisions;Currently+building+an+Agentic+Multi-Agent+AI+system;Open+to+Data+Science+and+ML+Engineer+roles" alt="Typing SVG" />
